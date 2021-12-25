@@ -9,3 +9,17 @@ Video card: Nvidia GeForce MX330, Operating system: Windows 10 home edition.
 ![graphs1](https://user-images.githubusercontent.com/93070344/147391052-a8b07646-5a90-4583-8eba-c7633d7f034a.png)
 
 
+
+
+
+
+
+![graphs2](https://user-images.githubusercontent.com/93070344/147391277-bf4be283-702d-4b76-b3e2-fb346b0f4df1.png)
+
+
+
+Comparison of the results of the code from the previous exercise to the current exercise.
+It can be seen that when it comes to graphs with a small number of vertices, the performance of the code written in Python is faster. But when you run the same codes on larger graphs (100+ vertices) the result changes:
+
+
+
