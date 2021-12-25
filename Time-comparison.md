@@ -24,3 +24,9 @@ It can be seen that when it comes to graphs with a small number of vertices, the
 
 ![image](https://user-images.githubusercontent.com/93070344/147391834-f3362cf7-ef9b-430c-abb4-f4319001263d.png)
 
+
+![image](https://user-images.githubusercontent.com/93070344/147392117-625ebea9-a085-40b1-bed1-777d77302ff1.png)
+
+Here the 1000 Nodes graph timed out in the python program (in the function center).
+
+
