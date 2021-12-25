@@ -1,4 +1,5 @@
 # The classes of the project
+
 ### Node
 This class represent a node in a directed graph.
 #### Variables:
@@ -16,17 +17,23 @@ This class implements the interface GraphAlgoInterface.
 * g - Directed Graphs.
 #### Methods:
 More information about the methods is under the section 'Methods'.
+
 ### DiGraph
 This class implements the interface GraphInterface and represent a directed graph.
 #### Variables:
 * Nodes - list that contains the nodes of the graph.
 * Edges - list that contains the nodes of the graph and the edges between them.
+* MC - the mode counter of the graph.
+* edgeCounter - the number of the edges in the graph
 #### Methods:
 More information about the methods is under the section 'Methods'.
+
 #### test_DiGraph
 Test class for the methods in DiGraph.
+
 #### test_GraphAlgo
 Test class for the methods in GraphAlgo.
+
 #### test_Performance
 Class to test the time of the functions.
 
