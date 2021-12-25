@@ -22,4 +22,5 @@ Comparison of the results of the code from the previous exercise to the current 
 It can be seen that when it comes to graphs with a small number of vertices, the performance of the code written in Python is faster. But when you run the same codes on larger graphs (100+ vertices) the result changes:
 
 
+![image](https://user-images.githubusercontent.com/93070344/147391834-f3362cf7-ef9b-430c-abb4-f4319001263d.png)
 
